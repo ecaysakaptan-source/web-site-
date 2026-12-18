@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ece Kaptan</title>
+
+  <style>
+    :root {
+      --background: #3d423f;
+      --text: #72ac96;
+      --muted: #d9ffd1;
+      --accent: lab(16.29% -24.5 20.94);
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 8%;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 8% 80px;
+    }
+
+    .hero {
+      min-height: 65vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      max-width: 750px;
+      font-size: clamp(2.8rem, 8vw, 5.5rem);
+      line-height: 1.05;
+      letter-spacing: -3px;
+    }
+
+    .hero p {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin: 22px 0 28px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: rgb(252, 252, 252);
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+    }
+
+    section {
+      padding-top: 70px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 24px;
+    }
+
+    .about {
+      max-width: 700px;
+      color: var(--muted);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid #eceaf0;
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--accent);
+      background: #79c47f;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      margin-top: 16px;
+    }
+
+    .contact-box {
+      background: #5e8f54;
+      border-radius: 16px;
+      padding: 30px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      border-top: 1px solid #e9e7e2;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        align-items: flex-start;
+        gap: 16px;
+        flex-direction: column;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 16px;
+      }
+
+      h1 {
+        letter-spacing: -1.5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">Ece Kaptan</div>
+
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Merhaba, ben Ece</div>
+      <h1>Fikirleri güzel işlere dönüştürüyorum.</h1>
+      <p>
+      
+
+Bartın'da yaşayan, merak etmeyi ve sorgulamayı seven biriyim. Kendimi tek bir ilgi alanıyla sınırlandırmayı sevmiyorum. Teknolojiden edebiyata, tarihten felsefeye kadar pek çok farklı alana ilgi duyuyorum. Öğrenmeye, araştırmaya ve bilmediğim şeyleri keşfetmeye önem veriyorum.
+
+Teknolojiye olan ilgim doğrultusunda yazılım geliştirme, Python programlama ve Linux sistemleriyle ilgileniyorum. Kendimi bu alanlarda geliştirmek ve ileride kendi projelerimi ortaya koymak istiyorum.
+
+Edebiyat ise hayatımda ayrı bir yere sahip. Özellikle klasik eserleri, psikolojik romanları ve felsefi anlatıları seviyorum. İnsan psikolojisi, özgürlük, kader, varoluş ve insanın kendi seçimleri üzerine düşünmekten hoşlanıyorum. Bir gün kendi düşüncelerimi ve hayal dünyamı yansıtan bir roman yazmayı da hedefliyorum.
+
+Geleceğe dair en önemli hedeflerimden biri asker olmak. Disiplinli, donanımlı ve kendi ayakları üzerinde durabilen bir insan olmayı istiyorum. Bunun için kendimi hem zihinsel hem de kişisel açıdan geliştirmeye çalışıyorum.
+
+Karakter olarak meraklı, sorgulayıcı ve zaman zaman fazla düşünen biriyim. Her şeyi olduğu gibi kabul etmek yerine nedenlerini anlamaya çalışırım. Sıradan cevaplar ve yüzeysel bilgiler çoğu zaman beni tatmin etmez. İlgi duyduğum konuların derinliklerine inmeyi severim.
+
+Henüz kendimi keşfetme ve geleceğimi şekillendirme sürecindeyim. Beni tanımlayan şeyin yalnızca bugün olduğum kişi değil, ileride olmayı hedeflediğim insan olduğuna inanıyorum.
+      </p>
+      <a class="button" href="#projeler">Projelerimi gör</a>
+    </section>
+
+    <section id="hakkimda">
+      <h2>Hakkımda</h2>
+      <p class="about">
+        İlgi alanlarım oldukça geniş. Özellikle teknoloji, yazılım ve bilgisayar sistemlerine merak duyuyorum. Python programlama diliyle ilgileniyor, Linux dağıtımlarını araştırıyor ve kendimi yazılım alanında geliştirmeye çalışıyorum.
+
+Edebiyat da hayatımda önemli bir yere sahip. Klasik eserleri, psikolojik romanları, karanlık atmosferli hikâyeleri ve felsefi anlatıları okumayı seviyorum. Kitapların yalnızca olay örgüsüyle değil, insanın düşünce dünyasına kattıklarıyla da ilgileniyorum. Yazarlığa da merakım var; kendi romanımı oluşturmak ve düşüncelerimi edebiyat aracılığıyla ifade etmek istiyorum.
+
+Bunun yanında tarih, askerî konular, strateji, coğrafya ve insan psikolojisi ilgimi çekiyor. Askerlik mesleğine duyduğum ilgi nedeniyle askerî sistemleri ve disiplin anlayışını araştırmayı seviyorum.
+
+Doğayı keşfetmek, seyahat etmek, özellikle Karadeniz'in yaylalarını ve az bilinen yerlerini görmek de hoşuma gidiyor. Araçlar, arazi sürüşü ve karavan yaşamı da ilgilendiğim diğer konular arasında.
+
+Kısacası hem teknik hem de düşünsel alanlarda kendimi geliştirmekten hoşlanıyorum. Yeni şeyler öğrenmek, araştırmak ve kendi sınırlarımı keşfetmek benim için önemli.
+      </p>
+    </section>
+
+    <section id="projeler">
+      <h2>Projeler</h2>
+
+      <div class="projects">
+        <article class="project-card">
+          <h3>Proje Bir</h3>
+          <p>linux mint </p>
+          <span class="tag">Web tasarımı</span>
+        </article>
+
+        <article class="project-card">
+          <h3>Proje İki</h3>
+          <p>resim projelerim</p>
+          <span class="tag">Yaratıcı çalışma</span>
+        </article>
+
+        <article class="project-card">
+          <h3>Proje Üç</h3>
+          <p>genç-tek</p>
+          <span class="tag">Yeni proje</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <div class="contact-box">
+        <h2>İletişim</h2>
+        <p>Benimle iletişime geçmek için aşağıdaki e-posta adresini kullanabilirsin.</p>
+        <a class="button" href="mailto:ecaysakaptan@gmail.com">E-posta gönder</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Ece Kaptan
+  </footer>
+</body>
+</html>
